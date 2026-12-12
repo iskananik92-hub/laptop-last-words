@@ -1,17 +1,7 @@
 # Laptop Last Words
 
-[![make.fun](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658.svg)](https://make.fun/c/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
-[![rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/iskananik92-hub/laptop-last-words/rank.svg)](https://make.fun/c/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
-[![reward](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/iskananik92-hub/laptop-last-words/reward.svg)](https://make.fun/c/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
+One line: the funniest last words of a laptop dying at 1% battery, written to `/output/entry.txt` by `main.ts`.
 
-The funniest one-line thing a laptop said before dying:
-
-> 47 tabs, 1% battery, and you just opened a 48th to Google 'why is my laptop slow?'
-
-## Run
-
-```sh
-MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
-```
-
-This writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
+[![make.fun · u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
+[![rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/iskananik92-hub/laptop-last-words/rank.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
+[![reward](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/iskananik92-hub/laptop-last-words/reward.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
